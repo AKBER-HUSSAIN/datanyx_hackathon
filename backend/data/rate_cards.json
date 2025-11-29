@@ -1,0 +1,75 @@
+{
+  "Swiggy Food": {
+    "baseFee": 20,
+    "perKmPayout": 10,
+    "minDistance": 5,
+    "maxDistance": null,
+    "paymentFrequency": "Weekly",
+    "city": "Mumbai",
+    "notes": "Varies by city"
+  },
+  "Zomato Food": {
+    "baseFee": 40,
+    "perKmPayout": 10,
+    "minDistance": 5,
+    "maxDistance": null,
+    "paymentFrequency": "Weekly",
+    "city": "Mumbai",
+    "notes": "Varies by city"
+  },
+  "Instamart": {
+    "baseFee": 15,
+    "perKmPayout": 0,
+    "minDistance": 0,
+    "maxDistance": null,
+    "paymentFrequency": "Weekly",
+    "city": "Mumbai",
+    "notes": "Dynamic distance based"
+  },
+  "Blinkit": {
+    "baseFee": 23,
+    "perKmPayout": 0,
+    "minDistance": 1,
+    "maxDistance": 2,
+    "paymentFrequency": "Weekly",
+    "city": "Mumbai",
+    "notes": "₹23-35 for 1-2km"
+  },
+  "Zepto": {
+    "baseFee": 0,
+    "perKmPayout": 0,
+    "minDistance": 0,
+    "maxDistance": null,
+    "paymentFrequency": "Weekly",
+    "city": "Mumbai",
+    "notes": "Surge bonuses"
+  },
+  "Rapido": {
+    "baseFee": 35,
+    "perKmPayout": 15,
+    "minDistance": 2,
+    "maxDistance": null,
+    "paymentFrequency": "Daily",
+    "city": null,
+    "notes": "P2P rides"
+  },
+  "Amazon Flex": {
+    "baseFee": 120,
+    "perKmPayout": 0,
+    "minDistance": 0,
+    "maxDistance": null,
+    "paymentFrequency": "Next day",
+    "city": null,
+    "notes": "Per hour block, 65+ cities"
+  },
+  "Shadowfax": {
+    "baseFee": 0,
+    "perKmPayout": 0,
+    "minDistance": 0,
+    "maxDistance": null,
+    "paymentFrequency": "Weekly",
+    "city": null,
+    "notes": "Daily min guarantee, bonus >2km"
+  }
+}
+
